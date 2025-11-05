@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Night and Day - Privacy Policy</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            max-width: 800px;
+            margin: 40px auto;
+            padding: 20px;
+            line-height: 1.6;
+            color: #333;
+        }
+        h1 { color: #1a1a1a; }
+        h2 { color: #2a2a2a; margin-top: 30px; }
+        .last-updated { color: #666; font-style: italic; }
+    </style>
+</head>
+<body>
+    <h1>Privacy Policy for Night and Day</h1>
+    <p class="last-updated">Last updated: November 5, 2025</p>
+
+    <h2>Introduction</h2>
+    <p>Night and Day ("we," "our," or "us") is committed to protecting your privacy. This Privacy Policy explains how we handle your information when you use our iOS application.</p>
+
+    <h2>Information We Collect</h2>
+    <h3>Health Data</h3>
+    <p>With your explicit permission, Night and Day accesses the following health data from Apple Health:</p>
+    <ul>
+        <li>Sleep analysis (sleep duration, sleep stages, time in bed)</li>
+        <li>Heart rate and heart rate variability</li>
+        <li>Resting heart rate</li>
+        <li>Workout and activity data</li>
+        <li>Active energy burned</li>
+        <li>Date of birth (for age-based calculations)</li>
+    </ul>
+    <p><strong>Important:</strong> All health data stays on your device. We never upload, store, or transmit your personal health information to our servers or any third parties.</p>
+
+    <h3>Usage Analytics</h3>
+    <p>We collect anonymous usage data through TelemetryDeck to improve the app:</p>
+    <ul>
+        <li>Which features you use (e.g., which tabs you view)</li>
+        <li>App crashes and errors</li>
+        <li>General usage patterns</li>
+    </ul>
+    <p><strong>Important:</strong> This data is anonymized and aggregated. TelemetryDeck is GDPR-compliant and does not track individual users.</p>
+
+    <h2>How We Use Your Information</h2>
+    <p>Health data is used exclusively on your device to:</p>
+    <ul>
+        <li>Calculate your sleep score and readiness score</li>
+        <li>Generate personalized insights and recommendations</li>
+        <li>Display trends and visualizations</li>
+        <li>Send you notifications about your sleep and activity</li>
+    </ul>
+
+    <h2>Data Storage</h2>
+    <p>All your health data and personal settings are stored locally on your iPhone. We do not maintain servers that store your personal information.</p>
+
+    <h2>Third-Party Services</h2>
+    <p>We use TelemetryDeck for privacy-focused analytics. TelemetryDeck:</p>
+    <ul>
+        <li>Does not collect personally identifiable information</li>
+        <li>Does not track users across apps</li>
+        <li>Is GDPR compliant</li>
+        <li>Stores data in the EU</li>
+    </ul>
+    <p>Learn more: <a href="https://telemetrydeck.com/privacy/">TelemetryDeck Privacy Policy</a></p>
+
+    <h2>Your Rights and Choices</h2>
+    <ul>
+        <li><strong>Access Health Data:</strong> Managed through iPhone Settings > Health</li>
+        <li><strong>Revoke Permissions:</strong> Go to iPhone Settings > Health > Data Access & Devices > Night and Day</li>
+        <li><strong>Delete Data:</strong> Delete the Night and Day app to remove all local data</li>
+        <li><strong>Private health data:</strong> Your personal health data never leaves your device. Private anonymous app usage data is minimally collected to improve app experiences.</li>
+    </ul>
+
+    <h2>Data Security</h2>
+    <p>Your health data is protected by iOS security features and never leaves your device. We follow Apple's security best practices for iOS development.</p>
+
+    <h2>Children's Privacy</h2>
+    <p>Night and Day is not intended for children under 13. We do not knowingly collect information from children.</p>
+
+    <h2>Changes to This Policy</h2>
+    <p>We may update this privacy policy from time to time. We will notify you of any changes by updating the "Last updated" date.</p>
+
+    <h2>Contact Us</h2>
+    <p>If you have questions about this privacy policy, contact us at:</p>
+    <p>Email: garethhobbdesign@gmail.com</p>
+
+    <h2>California Privacy Rights</h2>
+    <p>California residents: We do not sell your personal information.</p>
+</body>
+</html>
